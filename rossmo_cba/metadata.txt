@@ -1,0 +1,21 @@
+[general]
+name=Rossmo CBA
+qgisMinimumVersion=3.22
+description=Perfilamiento geográfico criminal mediante el algoritmo de Kim Rossmo (Criminal Geographic Targeting). Genera una superficie de probabilidad para estimar el área de residencia u operaciones de un ofensor serial.
+version=1.0.0
+author=Cátedra Nuevas Tecnologías Aplicadas a la Gestión de la Seguridad — UNVM
+email=docente@unvm.edu.ar
+about=Plugin desarrollado para la Licenciatura en Seguridad de la UNVM. Implementa el modelo CGT (Criminal Geographic Targeting) de Kim Rossmo para perfilamiento geográfico en casos de crímenes seriales. Genera una capa raster de probabilidad, identifica el punto de máxima probabilidad (anchor point estimado), calcula el CGT Hit Score y produce un informe del análisis. Compatible con datos del DPAD Córdoba y cualquier capa de puntos QGIS.
+
+tracker=https://github.com/docente/rossmo-cba/issues
+repository=https://github.com/docente/rossmo-cba
+
+tags=rossmo, perfilamiento geográfico, criminal geographic targeting, crimen serial, anchor point, QGIS, seguridad, criminología
+
+icon=resources/icon.svg
+experimental=False
+deprecated=False
+server=False
+
+changelog=
+    1.0.0 - Versión inicial con CGT, superficie de probabilidad y CGT Hit Score
